@@ -1,0 +1,14 @@
+
+
+export default async function Home({params}:
+    {
+        params : Promise<{slug : string[]}>
+    }
+) 
+{
+    const {slug} = await params
+  return (
+   <h1>Docs Feature page</h1>
+  );
+}
+ 
